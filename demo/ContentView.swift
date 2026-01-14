@@ -6,17 +6,22 @@
 //
 
 import SwiftUI
+import QTCommon
+
 
 struct ContentView: View {
+    @State var text: String = ""
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
+            TextField(text: $text) {
+                Text("hi")
+            }
             Text("Hello, world!")
         }
         .padding()
+
     }
+       
 }
 
 #Preview {
